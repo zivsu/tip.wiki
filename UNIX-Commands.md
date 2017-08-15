@@ -1,3 +1,5 @@
+[[http://www.brendangregg.com/Perf/linux_observability_tools.png | widht=200px]]
+
 #### 网络相关
 - [natstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#natstat)
 - [ssh](https://github.com/zivsu/tip/wiki/UNIX-Commands#ssh)
