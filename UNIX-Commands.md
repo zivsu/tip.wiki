@@ -13,7 +13,7 @@ netstat -anp tcp | grep LISTEN	        # 适用于FreeBSD
 ```
 
 ### _ssh_
-连接客户端的工具   
+Secure Shell的缩写, 连接客户端的工具   
 ```
 ssh user@]host[:port]
 ```
