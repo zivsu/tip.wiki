@@ -1,12 +1,40 @@
 #### 网络相关
 - [natstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#%E7%BD%91%E7%BB%9C%E7%9B%B8%E5%85%B3-1)
+- [ssh]()
 
 # 网络相关
-### natstat
+### _natstat_
 打印网络系统的状态信息
 
 ```
 查看正在监听的网络端口(sockets, TCP/UDP, IP)
 netstat -nlp | grep LISTEN 		# 适用于Linux
 netstat -anp tcp | grep LISTEN	        # 适用于FreeBSD
+```
+
+### _ssh_
+连接客户端的工具   
+```
+ssh user@]host[:port]
+```
+#### 关于ssh config
+配置文件可放置在`~/.ssh/` 和 `/etc/ssh/`文件夹下
+```
+config文件的格式：
+
+注释以#开头
+用Host指定特定的主机，*表示默认的
+具体可以参考/etc/ssh/config样例
+
+配置多个私钥文件，新增~/.ssh/config文件，并按照如下样例格式：
+
+Host github.com
+    HostName github.com
+    PreferredAuthentications publickey
+    IdentityFile ~/.ssh/github_rsa
+
+Host *
+    AddKeysToAgent yes
+    UseKeychain yes
+    IdentityFile ~/.ssh/id_rsa
 ```
