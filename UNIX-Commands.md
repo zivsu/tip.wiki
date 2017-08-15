@@ -1,4 +1,6 @@
-[[http://www.brendangregg.com/Perf/linux_observability_tools.png | widht=200px]]
+[[http://www.brendangregg.com/Perf/linux_observability_tools.png | width=600px]]
+
+图片来源于[linux perf](http://www.brendangregg.com/linuxperf.html)
 
 #### 网络相关
 - [natstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#natstat)
