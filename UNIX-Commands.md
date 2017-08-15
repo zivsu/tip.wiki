@@ -1,5 +1,5 @@
 #### 网络相关
-- [natstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#%E7%BD%91%E7%BB%9C%E7%9B%B8%E5%85%B3-1)
+- [natstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#natstat)
 - [ssh](https://github.com/zivsu/tip/wiki/UNIX-Commands#ssh)
 
 # 网络相关
