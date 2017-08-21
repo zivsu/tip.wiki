@@ -3,17 +3,22 @@
 图片来源于[linux perf](http://www.brendangregg.com/linuxperf.html)
 
 #### 网络相关
-- [natstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#natstat)
+netstat,ifconfig,ifdown,ifup,route,nslookup
+
+- [netstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#netstat)
 - [ssh](https://github.com/zivsu/tip/wiki/UNIX-Commands#ssh)
 
 # 网络相关
-### _natstat_
+### _netstat_
 打印网络系统的状态信息
 
 ```
 查看正在监听的网络端口(sockets, TCP/UDP, IP)
 netstat -nlp | grep LISTEN 		# 适用于Linux
 netstat -anp tcp | grep LISTEN	        # 适用于FreeBSD
+
+查看ESTABLISHED状态的情况
+netstat -an | grep ESTABLISHED
 ```
 
 ### _ssh_
