@@ -47,3 +47,10 @@ Host *
     UseKeychain yes
     IdentityFile ~/.ssh/id_rsa
 ```
+
+### _tcpdump_
+抓包工具
+```
+# 指定网卡 指定端口
+tcpdump -i eth0 -nnX port 21
+```
