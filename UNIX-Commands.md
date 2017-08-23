@@ -7,6 +7,7 @@ netstat,ifconfig,ifdown,ifup,route,nslookup
 
 - [netstat](https://github.com/zivsu/tip/wiki/UNIX-Commands#netstat)
 - [ssh](https://github.com/zivsu/tip/wiki/UNIX-Commands#ssh)
+- [tcpdump](https://github.com/zivsu/tip/wiki/UNIX-Commands#tcpdump)
 
 # 网络相关
 ### _netstat_
