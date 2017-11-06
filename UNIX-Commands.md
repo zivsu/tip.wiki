@@ -60,4 +60,7 @@ tcpdump -i eth0 -nnX port 21
 ```grep,sed,sort,awk```
 
 ### grep
-在文件demo.log中查找所有包行INFO的行
+```
+# 在文件demo.log中查找所有包行INFO的行
+grep 'INFO' demo.log
+```
