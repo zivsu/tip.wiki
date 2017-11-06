@@ -55,3 +55,9 @@ Host *
 # 指定网卡 指定端口
 tcpdump -i eth0 -nnX port 21
 ```
+
+# 日志处理相关
+```grep,sed,sort,awk```
+
+### grep
+在文件demo.log中查找所有包行INFO的行
