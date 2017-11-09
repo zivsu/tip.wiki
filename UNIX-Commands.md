@@ -64,3 +64,23 @@ tcpdump -i eth0 -nnX port 21
 # 在文件demo.log中查找所有包行INFO的行
 grep 'INFO' demo.log
 ```
+
+# 工具相关
+### crontab
+
+```
+编辑crontab文件
+crontab -e
+
+显示crontab文件
+crontab -l
+
+# 15minutes between 6pm and 6am
+0,15,30,45 18-06 * * * /bin/echo 'date' > /dev/console
+```
+
+#### 开启crontab日志
+
+- sudo vim /etc/rsyslog.conf
+- 去掉 cron.* /var/log/cron.log注释符
+- sudo service rsyslog restart
