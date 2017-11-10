@@ -8,3 +8,7 @@
 
 ### 杀死指定连接
 ```CLIENT KILL id 3```
+
+### 服务器的各种信息和统计数值
+```INFO  ``` 
+[命令详情](http://redisdoc.com/server/info.html)   
