@@ -19,6 +19,8 @@
 - `rabbitmqctl add_user name pwd` 创建用户
 - `rabbitmqctl delete_user name pwd` 删除用户
 - `rabbitmqctl list_user name pwd` 列举用户
-- `rabbitmqctl set_permissions -p <vhost> name ".*" ".*" ".*"` 设置权限，（配置｜写｜读）
+- `rabbitmqctl set_permissions -p <vhost> <name> ".*" ".*" ".*"` 设置权限，（配置｜写｜读）
+- `rabbitmqctl clear_permissions -p <vhost> <name>` 清除权限
+- `rabbitmqctl list_user_permissions <name>` 查看权限
 
 
