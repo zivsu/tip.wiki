@@ -22,5 +22,6 @@
 - `rabbitmqctl set_permissions -p <vhost> <name> ".*" ".*" ".*"` 设置权限，（配置｜写｜读）
 - `rabbitmqctl clear_permissions -p <vhost> <name>` 清除权限
 - `rabbitmqctl list_user_permissions <name>` 查看权限
+- `rabbitmqctl list_queues -p <vhost> name messages consumers memory`
 
 
