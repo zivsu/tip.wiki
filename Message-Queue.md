@@ -16,6 +16,7 @@
 - `rabbitmq-server -detached` 启动
 - `rabbitmqctl stop` 停止RabbitMQ应用程序和Erlang节点
 - `rabbitmqctl stop_app` 停止RabbitMQ应用程序
+- `rabbitmqctl start_app` 启动RabbitMQ应用程序
 - `rabbitmqctl add_user name pwd` 创建用户
 - `rabbitmqctl delete_user name pwd` 删除用户
 - `rabbitmqctl list_user name pwd` 列举用户
