@@ -26,6 +26,7 @@
 - `rabbitmqctl list_queues -p <vhost> name messages consumers memory`
 
 ### debian8 install rabbitmq3.6
+要求erlang版本在R16B03和18.3.x之间
 ```
 # Add to your sources list.
 echo "deb http://www.rabbitmq.com/debian/ testing main" | sudo tee -a /etc/apt/sources.list
