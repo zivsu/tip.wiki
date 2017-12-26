@@ -25,4 +25,15 @@
 - `rabbitmqctl list_user_permissions <name>` 查看权限
 - `rabbitmqctl list_queues -p <vhost> name messages consumers memory`
 
+### debian8 install rabbitmq3.6
+```
+# Add to your sources list.
+echo "deb http://www.rabbitmq.com/debian/ testing main" | sudo tee -a /etc/apt/sources.list
 
+# Add their key to prevent warning messages.
+wget https://www.rabbitmq.com/rabbitmq-signing-key-public.asc
+sudo apt-key add rabbitmq-signing-key-public.asc
+
+sudo apt-get update
+sudo apt-get install rabbitmq-server -y
+```
