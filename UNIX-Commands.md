@@ -54,6 +54,9 @@ Host *
 ```
 # 指定网卡 指定端口
 tcpdump -i eth0 -nnX port 21
+
+# 指定端口　指定协议
+tcpdump udp port 25000
 ```
 
 # 日志处理相关
