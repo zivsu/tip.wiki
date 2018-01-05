@@ -1,6 +1,6 @@
 ## 命令
 ### 移除退出的容器
-docker rm $(docker ps -a -q)
+docker rm $(docker ps -f "status=exited" -a -q)
 ### 移除无效的镜像
 docker rmi $(docker images -f "dangling=true" -q)
 
