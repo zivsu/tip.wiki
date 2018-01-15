@@ -6,7 +6,7 @@ CPU空闲率: 30%-20%
 
 Load Avarage: 系统负载是上升、平稳、下降的趋势，这个值应少于CPU个数
 
-### 新建用户(适用于debian7)
+### 新建用户(适用于debian7　Wheezy 2013)
 ```
 su app
 su -
