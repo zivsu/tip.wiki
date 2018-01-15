@@ -37,6 +37,16 @@ vim /etc/hosts
 reboot
 ```
 
+### ubuntu插入elixir
+```
+sudo apt-get update 
+sudo apt-get install erlang
+git clone https://github.com/elixir-lang/elixir.git 
+cd elixir/ 
+git checkout v1.4 
+make clean test 
+sudo make install
+```
 
 #### Commands
 ```
