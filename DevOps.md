@@ -24,8 +24,7 @@ apt-get update
 apt-get install sudo
 chmod u+w /etc/sudoers
 ```
-
-＃　为新建用户增加权限
+### 为新建用户增加权限
 ```
 vim /etc/sudoers
 app     ALL=(ALL:ALL) ALL
