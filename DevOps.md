@@ -8,7 +8,6 @@ Load Avarage: 系统负载是上升、平稳、下降的趋势，这个值应少
 
 ### 新建用户
 ```
-su app
 addgroup www
 useradd -g www -d /home/app -s /bin/bash -m app
 passwd app
