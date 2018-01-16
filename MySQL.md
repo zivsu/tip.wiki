@@ -11,6 +11,11 @@ tar -xvf mysql-server_5.6.37-1debian8_amd64.deb-bundle.tar -C mysql5.6
 sudo dpkg-preconfigure mysql-community-server_*.deb
 sudo dpkg -i mysql-{common,community-client,client,community-server,server}_*.deb
 cd -
+
+wget   http://dev.mysql.com/get/mysql-apt-config_0.3.6-1debian8_all.deb
+dpkg -i  mysql-apt-config_0.3.6-1debian8_all.deb
+sudo apt-get update
+sudo apt-get install mysql-server-5.6
 ```
 
 ### 配置
