@@ -1,3 +1,15 @@
+# 安装
+### 在debian install redis3.2
+```
+# 向/etc/apt/sources.list添加下面两行
+deb http://packages.dotdeb.org jessie all
+deb-src http://packages.dotdeb.org jessie all
+
+wget https://www.dotdeb.org/dotdeb.gpg
+apt-key add dotdeb.gpg
+apt-get update
+apt-get install redis-server
+```
 # 命令
 ### 查看redis最大连接数
 ```CONFIG GET maxclients```
