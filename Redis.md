@@ -10,6 +10,11 @@ apt-key add dotdeb.gpg
 apt-get update
 apt-get install redis-server
 ```
+### 使用密码登录
+```
+redis-cli -h 127.0.0.1 -a passwd
+```
+
 # 命令
 ### 查看redis最大连接数
 ```CONFIG GET maxclients```
