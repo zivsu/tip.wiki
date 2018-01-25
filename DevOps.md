@@ -47,7 +47,30 @@ make clean test
 sudo make install
 ```
 
+### Linux下Http高并发参数优化之TCP参数
+#### 文件句柄是限制
+```
+# 查看当前用户允许TCP打开的文件句柄最大数
+ulimit -n
+
+# 修改文件句柄
+vim /etc/security/limits.conf
+```
+退出shell终端窗口，重新登录（不是重启服务器），即可查看到最新的结果
+
+#### time_wait太多
+```
+vim /etc/sysctl.conf
+
+添加
+net.ipv4.tcp_tw_reuse = 1 ＃表示开启重用。允许将TIME-WAIT sockets重新用于新的TCP连接，默认为0，表示关闭；
+net.ipv4.tcp_tw_recycle = 1 ＃表示开启TCP连接中TIME-WAIT sockets的快速回收，默认为0，表示关闭。
+
+/sbin/sysctl -p　＃执行生效
+```
+
 #### Commands
 ```
 top
+netstat -n | awk '/^tcp/ {++S[$NF]} END {for(a in S) print a, S[a]}'
 ```
