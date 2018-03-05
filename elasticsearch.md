@@ -11,3 +11,8 @@ GET /_cat/nodes?v
 ```
 curl -XGET 'localhost:9200/_cat/indices?v&pretty'
 ```
+
+### Delete special index
+```
+curl -XDELETE 'localhost:9200/{index_name}?pretty'
+```
