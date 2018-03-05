@@ -9,5 +9,5 @@ GET /_cat/nodes?v
 ```
 ### List all indices
 ```
-GET /_cat/indices?v
+curl -XGET 'localhost:9200/_cat/indices?v&pretty'
 ```
