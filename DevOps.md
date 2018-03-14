@@ -74,3 +74,7 @@ net.ipv4.tcp_tw_recycle = 1 ＃表示开启TCP连接中TIME-WAIT sockets的快�
 top
 netstat -n | awk '/^tcp/ {++S[$NF]} END {for(a in S) print a, S[a]}'
 ```
+#### debian install mysql-client
+```
+sudo apt-get install mysql-client
+```
